@@ -36,7 +36,7 @@ A dark, GitHub-inspired theme for **Omarchy** featuring GitHub Dark surface tone
 1. Clone this repository into your Omarchy themes directory:
 
 ```bash
-git clone https://github.com/ezerfrlux/github-green.git ~/.config/omarchy/themes/github-green
+git clone https://github.com/aaronsalinas318/github-green.git ~/.config/omarchy/themes/github-green
 ```
 
 2. Select **github-green** from the Omarchy theme switcher (`Super + Ctrl + Shift + Space` or via the Omarchy menu).
